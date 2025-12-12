@@ -26,8 +26,8 @@ Channel.value(params.mate).set{g_6_1_g_2}
 (g_6_0_g42_6) = [g_6_1_g_2]
 g_18_0_g_17 = params.genome && file(params.genome, type: 'any').exists() ? file(params.genome, type: 'any') : ch_empty_file_1
 g_18_1_g_1 = params.genome && file(params.genome, type: 'any').exists() ? file(params.genome, type: 'any') : ch_empty_file_1
-g_19_1_g_17 = params.bowtie_index && file(params.bowtie_index, type: 'any').exists() ? file(params.bowtie_index, type: 'any') : ch_empty_file_2
-g_20_2_g_17 = params.bowtie2_index && file(params.bowtie2_index, type: 'any').exists() ? file(params.bowtie2_index, type: 'any') : ch_empty_file_3
+g_46_1_g_17 = params.bowtie_index && file(params.bowtie_index, type: 'any').exists() ? file(params.bowtie_index, type: 'any') : ch_empty_file_2
+g_47_2_g_17 = params.bowtie2_index && file(params.bowtie2_index, type: 'any').exists() ? file(params.bowtie2_index, type: 'any') : ch_empty_file_3
 
 //* autofill
 if ($HOSTNAME == "default"){
@@ -646,7 +646,7 @@ workflow {
 
 
 
-RNAFramework_Index(g_18_0_g_17,g_19_1_g_17,g_20_2_g_17)
+RNAFramework_Index(g_18_0_g_17,g_46_1_g_17,g_47_2_g_17)
 g_17_bowtieIndex02_g_2 = RNAFramework_Index.out.g_17_bowtieIndex02_g_2
 
 
