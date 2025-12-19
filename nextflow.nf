@@ -2,7 +2,7 @@ $HOSTNAME = ""
 params.outdir = 'results'  
 
 
-if (!params.reads){params.reads = ""} 
+if (!params.readsOrBam){params.readsOrBam = ""} 
 if (!params.mate){params.mate = ""} 
 if (!params.genome){params.genome = ""} 
 if (!params.bowtie_index){params.bowtie_index = ""} 
@@ -12,9 +12,9 @@ ch_empty_file_1 = file("$baseDir/.emptyfiles/NO_FILE_1", hidden:true)
 ch_empty_file_2 = file("$baseDir/.emptyfiles/NO_FILE_2", hidden:true)
 ch_empty_file_3 = file("$baseDir/.emptyfiles/NO_FILE_3", hidden:true)
 
-if (params.reads){
+if (params.readsOrBam){
 Channel
-	.fromFilePairs( params.reads,checkExists:true , size: params.mate == "single" ? 1 : params.mate == "pair" ? 2 : params.mate == "triple" ? 3 : params.mate == "quadruple" ? 4 : -1 ) 
+	.fromFilePairs( params.readsOrBam,checkExists:true , size: params.mate == "single" ? 1 : params.mate == "pair" ? 2 : params.mate == "triple" ? 3 : params.mate == "quadruple" ? 4 : -1 ) 
 	.set{g_5_0_g_2}
  (g_5_1_g42_6) = [g_5_0_g_2]
  } else {  

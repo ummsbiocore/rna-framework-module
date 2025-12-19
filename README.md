@@ -27,4 +27,5 @@ It processes BAM files produced by rf-map, counts the number of mismatches, dele
 
 #### rf-fold — Secondary Structure Prediction
 
-`rf-fold` performs RNA secondary structure prediction on selected transcripts or genomic regions using sequence and coverage information derived from the RNAFramework pipeline. It integrates read distribution data with folding algorithms to infer structural features that may be biologically relevant. The resulting structures can be used to study RNA stability, regulatory elements, or structure-function relationships in expressed RNAs.
+`rf-fold` performs RNA secondary structure prediction on selected transcripts or genomic regions using sequence and coverage information derived from the RNAFramework pipeline. It integrates read distribution data with folding algorithms to infer structural features that may be biologically relevant. The resulting structures can be used to study RNA stability, regulatory elements, or structure-function relationships in expressed RNAs. It employs ViennaRNA or RNAstructure methods for folding.
+[![Static Badge](https://img.shields.io/badge/DOI-10.1186%21748--7188--6--26-blue?style=for-the-badge)](https://link.springer.com/article/10.1186/1748-7188-6-26)
