@@ -48,7 +48,7 @@ input:
 output:
  path "rf_index/*"  ,emit:g_17_bowtieIndex02_g_2 
 
-container "quay.io/viascientific/rnaframework_vf:1.0.0"
+container "quay.io/ummsbiocore/rnaframework_vf:1.0.0"
 
 script:
 processors = task.cpus
@@ -122,7 +122,7 @@ output:
  tuple val(name), file("rf_map/${name}.bam")  ,emit:g_2_bamFile00_g_1 
  path "rf_map/logs/*.log" ,optional:true  ,emit:g_2_logFile11 
 
-container "quay.io/viascientific/rnaframework_vf:1.0.0"
+container "quay.io/ummsbiocore/rnaframework_vf:1.0.0"
 
 script:
 processors = task.cpus
@@ -230,7 +230,7 @@ output:
  path "*/*_index.rci"  ,emit:g_1_rc_index31_g_33 
  path "*/whitelists/*" ,optional:true  ,emit:g_1_directory44 
 
-container "quay.io/viascientific/rnaframework_vf:1.0.0"
+container "quay.io/ummsbiocore/rnaframework_vf:1.0.0"
 
 when:
 ! params.run_rfcount || (params.run_rfcount == "yes")
@@ -332,7 +332,7 @@ output:
  path "*/*.xml"  ,emit:g_33_transcript_reactivity00_g_36 
  path "*/*_plots"  ,emit:g_33_directory11 
 
-container "quay.io/viascientific/rnaframework_vf:1.0.0"
+container "quay.io/ummsbiocore/rnaframework_vf:1.0.0"
 
 script:
 processors = task.cpus
@@ -424,7 +424,7 @@ input:
 output:
  path "rf_combine/*_combined.xml"  ,emit:g_36_transcript_reactivity00_g_40 
 
-container "quay.io/viascientific/rnaframework_vf:1.0.0"
+container "quay.io/ummsbiocore/rnaframework_vf:1.0.0"
 
 when:
 !params.run_rfcombine || (params.run_rfcombine && params.run_rfcombine == "yes")
@@ -477,7 +477,7 @@ input:
 output:
  path "rf_fold/"  ,emit:g_40_directory00 
 
-container "quay.io/viascientific/rnaframework_vf:1.0.0"
+container "quay.io/ummsbiocore/rnaframework_vf:1.0.0"
 
 script:
 processors = task.cpus
